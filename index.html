@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QR Code Generator</title>
+    <!-- css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/generator.css">
+    <link rel="stylesheet" href="css/scanner.css">
+    <link
+      rel="shortcut icon"
+      href="image/_size=200x200&data=moattar.png"
+      type="image/x-icon"
+    />
+    <!-- font awesome cmd -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <nav >
+        <button class="nav-gene active">Generator</button>
+        <button class="nav-scan">Scanner</button>
+      </nav>
+      <div class="generator">
+        <h1>QR Code Generator</h1>
+        <p>Enter text or a URL to generate a QR code</p>
+        <div class="generate-form">
+          <input type="text" placeholder="Enter text or URL" />
+          <button>Generate QR Code</button>
+        </div>
+        <div class="generator-img">
+          <img src="image/_size=200x200&data=insta.png" alt="QR Code" />
+        </div>
+        <div class="generator-btn">
+          <button class="btn-link">
+            Download QR <i class="fa-solid fa-download"></i>
+          </button>
+        </div>
+      </div>
+
+
+
+
+         <div class="scanner" style="display: none;">
+          <h1>QR Code Scanner or Reader
+<i class="fa-solid fa-camera"></i>
+<i class="fa-solid fa-circle-stop"></i></h1>
+<form  class="scanner-form">
+    <input type="file" accept="image/*" hidden>
+
+<img src="image/_size=200x200&data=insta.png" alt="qr code" />
+<video></video>
+<div class="content">
+    <i class="fa-solid fa-cloud-arrow-up"></i>
+    <p>Upload QR code to scan </p>
+</div>
+</form>
+<div class="scanner-details">
+    <textarea disabled>https://www.youtube.com/@SaylaniMassITTraining</textarea>
+    <div class="btn">
+        <button class="close">Close</button>
+        <button class="copy">Copy</button>
+    </div>
+    
+</div>
+     
+    </div>
+    <!-- javascript -->
+    <script src="js/index.js"></script>
+    <script src="/js/generator.js"></script>
+  </body>
+</html>

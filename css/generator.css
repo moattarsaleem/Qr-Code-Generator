@@ -1,9 +1,18 @@
 .generator{
     overflow: hidden;
+    height: 215px;
+    transition: height 0.2s;
 }
+
+.generator.active{
+height: 545px;
+}
+
 .generator h1{ font-size: 21px;
 
 }
+
+
 .generator p{
     color: #555;
     font-size: 16px;
@@ -28,7 +37,7 @@
 .generate-form button {
     width: 100%;
     height: 55px;
-    background-color: #0283d8;
+    background-color: rgb(37, 41, 75);
     color: #fff;
     font-size: 18px;
     margin-top: 15px;

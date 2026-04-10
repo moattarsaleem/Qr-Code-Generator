@@ -14,7 +14,7 @@ generateBtn.addEventListener("click", () => {
     if (!qrValue.trim()) return;
 generateBtn.innerText = "Generating QR Code...";
 
-    qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${qrValue}`;
+    imgURL = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${qrValue}`;
 
     qrImg.src = imgURL;
 
@@ -35,13 +35,22 @@ downloadBtn.addEventListener("click", () => {
 
 function fetchImgURL(url) {
     fetch(url).then(res => res.blob()).then(file => {
-        let tempURL = URL.createObjectURL(file);
+
+        console.log(file);
+        let tempFile = URL.createObjectURL(file);
      let file_name = url.split("/").pop().split(".")[0];
      let extension = file.type.split("/")[1];
-     download(tempFile, `${file_name}.${extension}`);
+     download(tempFile, file_name,extension);
     })
     .catch(() => imgURL = '');
 
 }
 
-
+function download( tempFile, file_name,extension) {
+    let a = document.createElement("a");
+    a.href = tempFile;
+    a.download = `${file_name}.${extension}`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+}

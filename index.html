@@ -6,7 +6,7 @@
     <title>QR Code Generator</title>
     <!-- css -->
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/generator.css">
+    <link rel="stylesheet" href="css/generator.css"> 
     <link rel="stylesheet" href="css/scanner.css">
     <link
       rel="shortcut icon"
@@ -55,8 +55,8 @@
 <form  class="scanner-form">
     <input type="file" accept="image/*" hidden>
 
-<img src="image/_size=200x200&data=insta.png" alt="qr code" />
-<video></video>
+<img src="image/_size=200x200&data=insta.png" alt="qr code"  />
+<video id="preview"></video>
 <div class="content">
     <i class="fa-solid fa-cloud-arrow-up"></i>
     <p>Upload QR code to scan </p>
@@ -75,5 +75,9 @@
     <!-- javascript -->
     <script src="js/index.js"></script>
     <script src="/js/generator.js"></script>
+    <script src="/js/scanner.js"></script>
+   
+<script src="js/instascan.js"></script>
+<script src="https://rawgit.com/schmich/instascan-builds/master/instascan.min.js"></script>
   </body>
 </html>

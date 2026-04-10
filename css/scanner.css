@@ -1,5 +1,8 @@
 .scanner{
     overflow: hidden;
+    height: 280px;
+    transition: 0.2s;
+
 }
 
 .scanner h1{
@@ -13,7 +16,7 @@
     cursor: pointer;
 }
 .scanner h1 .fa-camera{
-    color: #0283d8;
+    color:  rgb(83, 88, 136);
 }
 
 .scanner h1 .fa-circle-stop{
@@ -51,7 +54,7 @@ justify-content: center;
 
 
 .scanner-form .content {
-    color: #0283d8;
+    color:  rgb(81, 87, 135);
 }
 
 .scanner-form .content i {
@@ -85,10 +88,39 @@ justify-content: center;
 .scanner-details .btn button{
     width: calc(100% / 2 - 10px);
     height: 50px;
-    background-color: #0283d8;
+    background-color: rgb(9, 11, 30);
     color: #fff;
     font-size: 16px;
     letter-spacing: 1px;
     border-radius: 5px;
  
+}
+
+
+
+
+
+
+.scanner.active{
+    height: 500px;
+}
+
+.scanner-form.active-img {
+    border: none;
+}
+
+.scanner-form.active-img img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.scanner-form.active-img .content {
+    display: none;
+}
+
+
+
+.scanner-form.active-video video {
+    display: block;
 }
